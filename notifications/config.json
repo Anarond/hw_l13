@@ -6,15 +6,15 @@
     "comment": "some comment",
     "reportLink": "",
     "language": "ru",
-    "allureFolder": "build/allure-report/",
+    "allureFolder": "allure-report/",
     "enableChart": true,
     "enableSuitesPublishing": false,
     "durationFormat": "HH:mm:ss.SSS",
     "customData": {}
   },
   "telegram": {
-    "token": "",
-    "chat": "",
+    "token": "8329239403:AAHsYZ3k1vn84GzwKyfLxgm5kq_c-6liA5I",
+    "chat": "-5196326006",
     "topic": "",
     "replyTo": "",
     "templatePath": "/templates/telegram.ftl"
